@@ -1,0 +1,19 @@
+# Core LLM & Framework
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-groq
+langchain-google-genai
+
+# Vector Database & Embeddings
+chromadb
+sentence-transformers
+huggingface_hub
+torch
+
+# Data Processing
+pandas
+openpyxl
+tqdm
